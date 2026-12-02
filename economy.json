@@ -1,0 +1,21 @@
+{
+  "NormalWinGold": 5,
+  "HardWinGold": 12,
+  "ExpertWinGold": 25,
+  "RescuePrice": 300,
+  "LifeRefillPrice": 400,
+  "SlotPrice": 50,
+  "CherryPrice": 75,
+  "BombPrice": 100,
+  "UfoPrice": 150,
+  "StoreAdGold": 20,
+  "StoreAdsPerDay": 3,
+  "BetweenLevelAds": false,
+  "FirstLevelWithInterstitials": 20,
+  "WinsBetweenInterstitials": 3,
+  "JarOpensAt": 600,
+  "JarCapacity": 1500,
+  "JarFillPerGold": 2,
+  "StarsPerChest": 30,
+  "StarChestGold": 20
+}
