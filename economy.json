@@ -10,7 +10,7 @@
   "UfoPrice": 150,
   "StoreAdGold": 20,
   "StoreAdsPerDay": 3,
-  "BetweenLevelAds": false,
+  "BetweenLevelAds": true,
   "FirstLevelWithInterstitials": 20,
   "WinsBetweenInterstitials": 3,
   "JarOpensAt": 600,
